@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Equitas | Nexus — Clinical Intelligence Platform</title>
+  <meta name="description" content="Equitas builds Nexus, an AI-powered intelligence layer for modern clinical development." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="background-glow"></div>
+
+  <header class="site-header">
+    <a href="#top" class="brand">EQUITAS</a>
+    <nav class="nav">
+      <a href="#overview">Overview</a>
+      <a href="#problem">Problem</a>
+      <a href="#architecture">How Nexus Works</a>
+      <a href="#platform">Platform</a>
+      <a href="#why">Why Equitas</a>
+    </nav>
+    <a href="#contact" class="nav-cta">Request Briefing</a>
+  </header>
+
+  <main id="top">
+    <section class="hero section" id="overview">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">NEXUS BY EQUITAS</p>
+        <h1>The operating system for modern clinical development.</h1>
+        <p class="hero-subtitle">
+          Nexus connects clinical, regulatory, quality and operational data into one trusted intelligence layer — helping life sciences teams detect risks earlier, coordinate execution and make better decisions.
+        </p>
+        <div class="hero-actions">
+          <a href="#architecture" class="btn btn-primary">Explore Nexus</a>
+          <a href="#contact" class="btn btn-secondary">Book a Demo</a>
+        </div>
+      </div>
+
+      <div class="nexus-dashboard reveal" aria-label="Conceptual Nexus Command dashboard">
+        <div class="dashboard-top">
+          <span>Nexus Command</span>
+          <span class="concept-pill">Concept</span>
+        </div>
+
+        <div class="dashboard-chart">
+          <svg viewBox="0 0 500 180" preserveAspectRatio="none" aria-hidden="true">
+            <path class="grid-line" d="M0 45 H500 M0 90 H500 M0 135 H500" />
+            <path class="chart-line chart-one" d="M20 140 C80 60, 120 130, 170 70 S260 80, 310 40 S390 120, 470 55" />
+            <path class="chart-line chart-two" d="M20 110 C90 150, 140 70, 220 95 S340 45, 470 105" />
+          </svg>
+        </div>
+
+        <div class="dashboard-grid">
+          <article class="dash-card">
+            <span>Portfolio Health</span>
+            <div class="bar"><i></i></div>
+          </article>
+          <article class="dash-card">
+            <span>Study Risk Signals</span>
+            <div class="status-dots"><i></i><i></i><i></i></div>
+          </article>
+          <article class="dash-card">
+            <span>Submission Readiness</span>
+            <p>Evidence review</p>
+            <p>Regulatory pack</p>
+          </article>
+          <article class="dash-card">
+            <span>Regulatory Milestones</span>
+            <div class="mini-timeline"><i></i><i></i><i></i></div>
+          </article>
+          <article class="dash-card">
+            <span>AI Recommendations</span>
+            <p class="tag">Safety signal</p>
+            <p class="tag">Enrollment risk</p>
+          </article>
+          <article class="dash-card">
+            <span>Executive Briefing</span>
+            <p>Key updates</p>
+            <p>Open actions</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    
+    <section class="section problem" id="problem">
+      <div class="section-copy reveal">
+        <p class="eyebrow">THE PROBLEM</p>
+        <h2>Clinical data is everywhere. Decision intelligence is not.</h2>
+        <p>
+          Trial teams work across EDC, eTMF, CTMS, safety, regulatory, finance and vendor systems. Decisions slow down when critical information lives in different places.
+        </p>
+      </div>
+
+      <div class="architecture-visual reveal">
+        <div class="source-card">
+          <h3>Fragmented Systems</h3>
+          <ul>
+            <li>Clinical data capture</li>
+            <li>Trial operations</li>
+            <li>Safety review</li>
+            <li>Quality workflows</li>
+            <li>Regulatory milestones</li>
+          </ul>
+        </div>
+
+        <div class="nexus-core">
+          <span>NEXUS</span>
+        </div>
+
+        <div class="source-card">
+          <h3>Connected Decisions</h3>
+          <ul>
+            <li>Risk detection</li>
+            <li>Submission readiness</li>
+            <li>Portfolio briefing</li>
+            <li>Executive actions</li>
+            <li>Operational visibility</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section how-nexus" id="architecture">
+      <div class="section-heading reveal">
+        <p class="eyebrow">HOW NEXUS WORKS</p>
+        <h2>One intelligence layer. Every clinical decision.</h2>
+        <p>
+          Nexus connects fragmented clinical, operational, quality and regulatory systems into a unified decision layer for clinical leadership.
+        </p>
+      </div>
+
+      <div class="nexus-pipeline reveal">
+        <div class="pipeline-panel pipeline-left">
+          <p class="panel-label">SOURCE SYSTEMS</p>
+
+          <button class="source-row active" data-path="edc">
+            <span>EDC</span>
+            <small>Clinical data capture</small>
+          </button>
+          <button class="source-row" data-path="ctms">
+            <span>CTMS</span>
+            <small>Study operations</small>
+          </button>
+          <button class="source-row" data-path="etmf">
+            <span>eTMF</span>
+            <small>Trial master file</small>
+          </button>
+          <button class="source-row" data-path="safety">
+            <span>Safety</span>
+            <small>Signal and case review</small>
+          </button>
+          <button class="source-row" data-path="quality">
+            <span>Quality</span>
+            <small>Audit and inspection readiness</small>
+          </button>
+          <button class="source-row" data-path="regulatory">
+            <span>Regulatory</span>
+            <small>Submissions and milestones</small>
+          </button>
+        </div>
+
+        <div class="pipeline-centre">
+          <svg class="pipeline-lines" viewBox="0 0 700 420" preserveAspectRatio="none" aria-hidden="true">
+            <path class="pipe pipe-a active" data-pipe="edc" d="M0 80 C180 80 170 210 340 210 C500 210 500 80 700 80"/>
+            <path class="pipe pipe-b" data-pipe="ctms" d="M0 150 C160 150 190 210 340 210 C500 210 520 150 700 150"/>
+            <path class="pipe pipe-c" data-pipe="etmf" d="M0 220 C160 220 190 210 340 210 C500 210 520 220 700 220"/>
+            <path class="pipe pipe-d" data-pipe="safety" d="M0 290 C160 290 190 210 340 210 C500 210 520 290 700 290"/>
+            <path class="pipe pipe-e" data-pipe="quality" d="M0 350 C180 350 170 210 340 210 C500 210 500 350 700 350"/>
+            <path class="pipe pipe-f" data-pipe="regulatory" d="M0 35 C210 35 165 210 340 210 C525 210 475 35 700 35"/>
+          </svg>
+
+          <div class="nexus-orb">
+            <span>NEXUS</span>
+            <small>Intelligence Layer</small>
+            <ul>
+              <li>AI Engine</li>
+              <li>Knowledge Graph</li>
+              <li>Workflow Engine</li>
+              <li>Governance</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="pipeline-panel pipeline-right">
+          <p class="panel-label">EXECUTIVE OUTCOMES</p>
+
+          <div class="outcome-card active" data-output="edc">
+            <span>Portfolio Health</span>
+            <div class="mini-bar"><i></i></div>
+            <small>Programme-level visibility</small>
+          </div>
+
+          <div class="outcome-card" data-output="safety">
+            <span>Risk Detection</span>
+            <div class="risk-dots"><i></i><i></i><i></i></div>
+            <small>AI-powered monitoring</small>
+          </div>
+
+          <div class="outcome-card" data-output="regulatory">
+            <span>Submission Readiness</span>
+            <small>Inspection-ready execution</small>
+          </div>
+
+          <div class="outcome-card" data-output="ctms">
+            <span>Executive Briefing</span>
+            <small>Decision-ready intelligence</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section platform" id="platform">
+      <div class="section-heading reveal">
+        <p class="eyebrow">THE PLATFORM</p>
+        <h2>Four layers of clinical intelligence.</h2>
+        <p>Nexus is designed as a connected intelligence layer that turns fragmented operational data into decision-ready clinical insight.</p>
+      </div>
+
+      <div class="layer-grid">
+        <article class="layer-card reveal">
+          <span class="layer-number">01</span>
+          <h3>Data Intelligence</h3>
+          <p>Standardise clinical and operational sources with lineage, metadata and secure access.</p>
+        </article>
+        <article class="layer-card reveal">
+          <span class="layer-number">02</span>
+          <h3>Knowledge Intelligence</h3>
+          <p>Connect protocols, endpoints, milestones, risks and regulatory context into one knowledge layer.</p>
+        </article>
+        <article class="layer-card reveal">
+          <span class="layer-number">03</span>
+          <h3>Predictive Intelligence</h3>
+          <p>Surface study risks, bottlenecks and operational signals before they become programme delays.</p>
+        </article>
+        <article class="layer-card reveal">
+          <span class="layer-number">04</span>
+          <h3>Operational Intelligence</h3>
+          <p>Support leadership decisions, workflow coordination and executive reporting across the portfolio.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section outcomes" id="outcomes">
+      <div class="section-heading reveal">
+        <p class="eyebrow">OUTCOMES</p>
+        <h2>From fragmented reporting to clinical execution intelligence.</h2>
+      </div>
+
+      <div class="outcome-grid">
+        <article class="industry-card reveal">
+          <h3>Detect risks earlier</h3>
+          <p>Surface study, site and submission signals before they become leadership escalations.</p>
+        </article>
+        <article class="industry-card reveal">
+          <h3>Reduce manual reporting</h3>
+          <p>Turn recurring status updates into automated, decision-ready executive briefings.</p>
+        </article>
+        <article class="industry-card reveal">
+          <h3>Unify leadership visibility</h3>
+          <p>Give clinical leaders one trusted view across portfolio, operations and regulatory readiness.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section industries" id="industries">
+      <div class="section-heading reveal">
+        <p class="eyebrow">WHO USES NEXUS</p>
+        <h2>Built for the teams that run clinical development.</h2>
+      </div>
+
+      <div class="industry-grid">
+        <article class="industry-card reveal">
+          <h3>Clinical Operations</h3>
+          <p>Monitor study execution, site risk, recruitment signals and operational bottlenecks.</p>
+        </article>
+        <article class="industry-card reveal">
+          <h3>Regulatory Affairs</h3>
+          <p>Track milestones, readiness gaps, inspection preparation and submission dependencies.</p>
+        </article>
+        <article class="industry-card reveal">
+          <h3>Biometrics & Data Science</h3>
+          <p>Connect clinical data workflows, analysis readiness and evidence generation.</p>
+        </article>
+        <article class="industry-card reveal">
+          <h3>Executive Leadership</h3>
+          <p>Convert complex programme activity into clear, decision-ready portfolio intelligence.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section why" id="why">
+      <div class="section-copy reveal">
+        <p class="eyebrow">WHY EQUITAS</p>
+        <h2>Built as a clinical operating system, not another point solution.</h2>
+        <p>
+          Equitas combines clinical development expertise, enterprise analytics and AI-native thinking to help regulated organisations move from fragmented reporting to connected decision-making.
+        </p>
+      </div>
+
+      <div class="comparison reveal">
+        <div class="comparison-panel muted">
+          <h3>Legacy Clinical Development</h3>
+          <ul>
+            <li>Disconnected systems</li>
+            <li>Manual reporting</li>
+            <li>Spreadsheet-driven decisions</li>
+            <li>Limited operational visibility</li>
+            <li>Slow leadership updates</li>
+          </ul>
+        </div>
+
+        <div class="comparison-arrow">→</div>
+
+        <div class="comparison-panel active">
+          <h3>Nexus Platform</h3>
+          <ul>
+            <li>Unified intelligence layer</li>
+            <li>AI-assisted decisions</li>
+            <li>Audit-ready workflows</li>
+            <li>Executive visibility</li>
+            <li>Connected clinical execution</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-section reveal" id="contact">
+      <div>
+        <p class="eyebrow">START WITH NEXUS</p>
+        <h2>Ready to modernise clinical development?</h2>
+        <p>Request a technical briefing to map your clinical workflow and explore where connected intelligence can create value.</p>
+      </div>
+      <div class="cta-actions">
+        <a href="mailto:contact@equitasdatasolutions.com" class="btn btn-primary">Request Architecture Review</a>
+        <a href="#overview" class="btn btn-secondary">Download Overview</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>© 2026 Equitas. Nexus — Intelligence. Connected.</span>
+    <div>
+      <a href="#">Privacy</a>
+      <a href="#">Terms</a>
+      <a href="mailto:contact@equitasdatasolutions.com">Contact</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
